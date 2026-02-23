@@ -2,12 +2,11 @@ name: Windows Cloud PC - Anydesk (Optimized 6h)
 
 on:
   workflow_dispatch:
-
 jobs:
   build:
     name: Start Building...
-    runs-on: windows-latest
-    timeout-minutes: 360  # Maximum 6 hours (GitHub runner limit)
+    runs-on: tenki-standard-medium-4c-8g
+    timeout-minutes: 360 # Maximum 6 hours (GitHub runner limit)
 
     steps:
       - name: Downloading & Installing Essentials
